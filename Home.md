@@ -38,3 +38,5 @@ Write at least 20 unit test and 10 integration tests
 
 
 **(See Milestones)**
+[Requirements for the 2 people goals](https://github.com/VANCOLD/webshop/milestone/2)
+[Requirements for the 3 people goals](https://github.com/VANCOLD/webshop/milestone/3)
