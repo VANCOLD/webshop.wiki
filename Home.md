@@ -10,9 +10,13 @@ different.
 
 Requirements
 • All routes should use the REST style
+
 • All routes should handle JSON (except the files route)
+
 • All data should be validated
+
 • All data should be stored on a database
+
 • There should be a page where all products are visible
 • The products should have a product image
 • You should be able to filter the products by categories
